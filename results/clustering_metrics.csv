@@ -1,0 +1,5 @@
+algorithm,n_clusters,silhouette_score,davies_bouldin_index,calinski_harabasz_score
+KMeans,3,0.4242,0.8652,53048.24
+DBSCAN,2,0.5531,0.3537,2350.92
+Hierarchical,3,0.403,0.9441,48195.47
+KMeans_Temporal,5,0.202,1.3346,11390.36

@@ -1,0 +1,26 @@
+# Data files
+Crimes_-_2001_to_Present_20260211.csv
+data/
+*.csv
+!results/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# MLflow
+mlruns/
+mlruns.db
+
+# Models
+models/*.pkl
+
+# Streamlit
+.streamlit/config.toml
+
+# OS
+.DS_Store
+Thumbs.db
